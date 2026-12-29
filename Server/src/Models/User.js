@@ -44,10 +44,10 @@ const UserSchema = new mongoose.Schema({
     },
     // Runner Availability Toggle
     // True if a Student has active Runner Mode enabled to accept delivery requests
-    isRunnerActive: {
-        type: Boolean,
-        default: false
-    },
+    // isRunnerActive: {
+    //     type: Boolean,
+    //     default: false
+    // },
     // Runner delivery statistics
     deliveryStats: {
         deliveriesCompleted: { type: Number, default: 0 }

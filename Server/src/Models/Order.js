@@ -46,7 +46,7 @@ const OrderSchema = new mongoose.Schema({
     // Delivery status state timeline progression
     status: {
         type: String,
-        enum: ['Pending', 'Accepted', 'Preparing', 'OutForDelivery', 'Delivered', 'Cancelled'],
+        enum: ['Pending', 'Accepted', 'Preparing', 'OutForDelivery', 'Delivered'],
         default: 'Pending'
     },
     // Total sum cost of the ordered menu items (calculated securely on backend)

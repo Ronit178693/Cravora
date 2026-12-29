@@ -37,10 +37,10 @@ const PackageSchema = new mongoose.Schema({
         default: 1
     },
     // Pickup location inside/outside university gates
-    pickupLocation: {
-        type: String,
-        required: [true, 'Please specify where to pick this up (e.g., Main Gate)']
-    },
+    // pickupLocation: {
+    //     type: String,
+    //     required: [true, 'Please specify where to pick this up (e.g., Main Gate)']
+    // },
     // Delivery dropoff point on campus
     dropLocation: {
         type: String,
@@ -49,7 +49,7 @@ const PackageSchema = new mongoose.Schema({
     // Delivery status state timeline progression
     status: {
         type: String,
-        enum: ['Pending', 'Accepted', 'PickedUp', 'Delivered', 'Cancelled'],
+        enum: ['Pending', 'Accepted', 'PickedUp', 'Delivered'],
         default: 'Pending'
     },
     // Custom tip fee offered to the runner (validated as positive number)
